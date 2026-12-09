@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Engineering company website, laboratory work 8, variant 27">
+  <title>ПІБ — Група — Лабораторна робота №8 — Варіант 27</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="header" id="home">
+    <div class="container topbar">
+      <a class="brand" href="#home">ENGINEERS</a>
+      <div class="contact"><span class="contact-icon" aria-hidden="true">⌖</span><div><strong>San Francisco</strong><small>California, USA</small></div></div>
+      <div class="contact"><span class="contact-icon" aria-hidden="true">☏</span><div><strong>+1 (415) 555-0100</strong><small>Office phone</small></div></div>
+      <div class="contact"><span class="contact-icon" aria-hidden="true">✉</span><div><strong>info@example.com</strong><small>Contact our team</small></div></div>
+    </div>
+    <nav class="navigation" aria-label="Main navigation">
+      <div class="container nav-links">
+        <a href="#home" class="active">Home</a><a href="#about">About us</a><a href="#projects">Our projects</a><a href="#services">Services</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+  <main>
+    <section class="hero" aria-label="Engineering services">
+      <div class="hero-image" id="hero-image"></div>
+      <h1 id="hero-title">We Are <strong>Leading Industry</strong> of Engineers</h1>
+      <button class="arrow prev" id="hero-prev" type="button" aria-label="Previous slide">←</button>
+      <button class="arrow next" id="hero-next" type="button" aria-label="Next slide">→</button>
+      <div class="dots"><button class="dot selected" type="button" data-slide="0" aria-label="Slide 1" aria-current="true"></button><button class="dot" type="button" data-slide="1" aria-label="Slide 2" aria-current="false"></button></div>
+    </section>
+    <section class="services container" id="services">
+      <div class="section-heading centered"><span class="eyebrow">What we do</span><h2>We Are <strong>Leading Industry</strong> of<br> Engineering. We Love What We Do</h2></div>
+      <div class="service-grid">
+        <article class="service"><span class="number">01</span><img src="images/team.svg" alt="" width="60" height="58"><h3>Professional Team</h3><p>Experienced specialists working together on every stage of your project.</p></article>
+        <article class="service"><span class="number">02</span><img src="images/ideas.svg" alt="" width="60" height="58"><h3>Great Ideas</h3><p>Creative solutions that turn complex engineering plans into reality.</p></article>
+        <article class="service"><span class="number">03</span><img src="images/building.svg" alt="" width="60" height="58"><h3>Quality Building</h3><p>Careful planning and reliable materials for long-lasting structures.</p></article>
+        <article class="service"><span class="number">04</span><img src="images/works.svg" alt="" width="60" height="58"><h3>Quality Works</h3><p>Attention to detail from the first drawing to the final result.</p></article>
+      </div>
+    </section>
+    <section class="experience" id="about">
+      <div class="container experience-grid">
+        <img class="planning" src="https://images.pexels.com/photos/8961133/pexels-photo-8961133.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" alt="Engineering team reviewing architectural plans">
+        <div class="experience-copy" id="experience">
+          <span class="eyebrow">Why choose us</span><h2>More than <strong>50 years of experience</strong> in industry</h2>
+          <p>We combine technical knowledge, thoughtful design and practical solutions to deliver dependable engineering projects.</p>
+          <ul class="benefits">
+            <li><img src="images/expert.svg" alt=""><div><h3>Experts in Building</h3><p>Reliable solutions for every project.</p></div></li>
+            <li><img src="images/design.svg" alt=""><div><h3>Modern Design</h3><p>Practical ideas and modern technology.</p></div></li>
+            <li><img src="images/floor.svg" alt=""><div><h3>Leading in Floor Planning</h3><p>Functional and efficient layouts.</p></div></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section class="quote container" id="contact">
+      <img class="engineer" src="https://images.pexels.com/photos/4981775/pexels-photo-4981775.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1000" alt="Engineer wearing a protective helmet">
+      <div class="quote-panel"><span class="eyebrow">Get a quote</span><h2>Request A <strong>Quote</strong></h2>
+        <form id="quote-form" class="quote-form">
+          <label><span>Your name*</span><input name="name" autocomplete="name" required></label>
+          <label><span>Phone number</span><input type="tel" name="phone" autocomplete="tel"></label>
+          <label><span>Your email*</span><input type="email" name="email" autocomplete="email" required></label>
+          <label><span>Subject</span><input name="subject"></label>
+          <label class="message"><span>Message*</span><textarea name="message" rows="4" required></textarea></label>
+          <button class="send" type="submit">Send message</button>
+          <p class="form-status" id="form-status" role="status" hidden></p>
+        </form>
+      </div>
+    </section>
+    <section class="projects" id="projects">
+      <div class="container"><span class="eyebrow">Our projects</span><h2>Explore Our <strong>Recent Projects</strong></h2>
+        <div class="project-gallery">
+          <div class="project-grid" id="project-grid">
+            <figure><img src="https://images.pexels.com/photos/10514729/pexels-photo-10514729.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1000" alt="Industrial pipe system"></figure>
+            <figure><img src="https://images.pexels.com/photos/3736109/pexels-photo-3736109.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1000" alt="Metalworking in an industrial workshop"></figure>
+            <figure><img src="https://images.pexels.com/photos/4883682/pexels-photo-4883682.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1000" alt="Industrial processing facility"></figure>
+          </div>
+          <button class="arrow prev" id="project-prev" type="button" aria-label="Previous project">←</button><button class="arrow next" id="project-next" type="button" aria-label="Next project">→</button>
+        </div>
+      </div>
+    </section>
+  </main>
+  <a href="#home" class="back-to-top" id="back-to-top" aria-label="Back to top" hidden>↑</a>
+</body>
+</html>
